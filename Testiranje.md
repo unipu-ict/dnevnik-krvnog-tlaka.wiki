@@ -22,3 +22,7 @@ Podaci nisu smješteni u ListFragment
 * _Dijagnoza-69_<br/>
 Graf ide van granica screena.<br/>
 Dodati nazive varijabli u legendu.
+
+###Bugfixing
+
+Nakon što se napravi popis bugova, team leader pregleda popis zajedno sa testerom i nakon toga dodijeli bug programeru preko Issues - Assignee. Kad programer riješi bug, napiše to u komentar, i zatim tester (ili team leader) pregledaju dali je to stvarno riješeno u posljednjoj verziji programa nakon čega se slučaj zatvara preko Issues - Close Issue
