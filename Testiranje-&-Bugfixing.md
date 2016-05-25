@@ -23,7 +23,7 @@ Forma za unos nebi trebala biti tu, nego na screenu Unos<br/>
 Umjesto toga, tu treba pisati zadnji unos krvnog tlaka.
 
 * _KT-3_<br/>
-Tipka dodaj nas ne prebacuje u screen Unos<br/>
+Tipka "Dodaj" nas ne prebacuje u screen Unos<br/>
 
 ...
 
