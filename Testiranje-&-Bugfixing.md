@@ -10,16 +10,29 @@ Bug je sve što ne odgovara skici aplikacije koje se držimo. To može biti kriv
 Kod testiranja, za svaku pronađenu grešku napravit ćemo novi Issue i navesti "bug" pod Labels sa desne strane. Pod naslov pišemo <u>naziv screena</u> na kojem je uočen bug i <u>jedinstveni broj</u>, a pod <u>komentar</u> navodimo što je neispravno. 
 
 ###Primjer
-Zasad imamo četiri glavna screena (Prikaz, Povijest, Unos, Dijagnoza) pa bi to izgledalo ovako:
+<img src="http://s33.postimg.org/9wjiu4w0v/screenovi.jpg">
 
-* _Prikaz-1_<br/>
-Pogrešan naziv tipke.<br/>
-Dodati button "Unos" u LinearLayout ispod labele "Naslov"
+Zasad imamo četiri glavna screena (UKT, KT, D, P) pa bi to izgledalo ovako:
 
-* _Povijest-3_<br/>
+* _KT-1_<br/>
+Zadnja tri unosa se pojavljuju u Toastu.<br/>
+Trebali bi pisati u donjem dijelu screena.
+
+* _KT-2_<br/>
+Forma za unos nebi trebala biti tu, nego na screenu Unos<br/>
+Umjesto toga, tu treba pisati zadnji unos krvnog tlaka.
+
+* _KT-3_<br/>
+Tipka dodaj nas ne prebacuje u screen Unos<br/>
+
+...
+
+* _P-3_<br/>
 Podaci nisu smješteni u ListFragment
 
-* _Dijagnoza-69_<br/>
+...
+
+* _D-69_<br/>
 Graf ide van granica screena.<br/>
 Dodati nazive varijabli u legendu.
 
