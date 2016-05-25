@@ -10,11 +10,13 @@ Kod testiranja, za svaku pronađenu grešku napravit ćemo novi Issue i navesti 
 ###Primjer
 Zasad imamo četiri glavna screena (Prikaz, Povijest, Unos, Dijagnoza) pa bi to izgledalo ovako:
 
-_Prikaz-1_
-Pogrešan naziv tipke. Dodati button "Unos" u LinearLayout ispod labele "Naslov"
+* _Prikaz-1_
+Pogrešan naziv tipke.
+Dodati button "Unos" u LinearLayout ispod labele "Naslov"
 
-_Povijest-3_
+* _Povijest-3_
 Podaci nisu smješteni u ListFragment
 
-_Dijagnoza-69_
-Graf ide van granica screena. Dodati nazive varijabli u legendu.
+* _Dijagnoza-69_
+Graf ide van granica screena.
+Dodati nazive varijabli u legendu.
