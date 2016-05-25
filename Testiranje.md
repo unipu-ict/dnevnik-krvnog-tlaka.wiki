@@ -7,7 +7,7 @@ Koristit ćemo ih prilikom testiranja za evidenciju aktualnih bugova na aplikaci
 Bug je sve što ne odgovara skici aplikacije koje se držimo. To može biti krivi naziv labele ili krivi naziv tipke, ali isto tako to može biti i neki problem u funkcionalnosti. Primjerice dohvat prvog zapisa na mjestu gdje bi prema skici trebao biti dinamički dohvaćen zadnji zapis prema skici, pogrešno ažuriranje grafa ili neke druge vrijednosti nakon unosa iste.
 
 ###Kako ćemo evidentirati bug?
-Kod testiranja, za svaku pronađenu grešku napravit ćemo novi Issue i navesti "bug" pod Labels sa desne strane. Pod naslov pišemo <u>naziv screena<u> na kojem je uočen bug i <u>jedinstveni broj<u>, a pod <u>komentar<u> navodimo što je neispravno. 
+Kod testiranja, za svaku pronađenu grešku napravit ćemo novi Issue i navesti "bug" pod Labels sa desne strane. Pod naslov pišemo <u>naziv screena</u> na kojem je uočen bug i <u>jedinstveni broj</u>, a pod <u>komentar</u> navodimo što je neispravno. 
 
 ###Primjer
 Zasad imamo četiri glavna screena (Prikaz, Povijest, Unos, Dijagnoza) pa bi to izgledalo ovako:
