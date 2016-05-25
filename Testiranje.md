@@ -1,5 +1,7 @@
-Znači ukratko smo se upoznali sa Issues-ima zadnjih par dana.
+Znači ukratko smo se upoznali sa Issues-ima zadnjih par dana.<br/>
 Koristit ćemo ih prilikom testiranja za evidenciju aktualnih bugova na aplikaciji.
+
+<img src="http://mitosystems.com/wp-content/uploads/2014/11/bigstock-Code-bug-13044284-300x225.jpg">
 
 ###Što je bug?
 Bug je sve što ne odgovara skici aplikacije koje se držimo. To može biti krivi naziv labele ili krivi naziv tipke, ali isto tako to može biti i neki problem u funkcionalnosti. Primjerice dohvat prvog zapisa na mjestu gdje bi prema skici trebao biti dinamički dohvaćen zadnji zapis prema skici, pogrešno ažuriranje grafa ili neke druge vrijednosti nakon unosa iste.
