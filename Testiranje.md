@@ -1,4 +1,5 @@
-Znači ukratko smo se upoznali sa Issues-ima zadnjih par dana. Koristit ćemo ih prilikom testiranja za evidenciju aktualnih bugova na aplikaciji.
+Znači ukratko smo se upoznali sa Issues-ima zadnjih par dana.
+Koristit ćemo ih prilikom testiranja za evidenciju aktualnih bugova na aplikaciji.
 
 ###Što je bug?
 Bug je sve što ne odgovara skici aplikacije koje se držimo. To može biti krivi naziv labele ili krivi naziv tipke, ali isto tako to može biti i neki problem u funkcionalnosti. Primjerice dohvat prvog zapisa na mjestu gdje bi prema skici trebao biti dinamički dohvaćen zadnji zapis prema skici, pogrešno ažuriranje grafa ili neke druge vrijednosti nakon unosa iste.
@@ -9,11 +10,11 @@ Kod testiranja, za svaku pronađenu grešku napravit ćemo novi Issue i navesti 
 ###Primjer
 Zasad imamo četiri glavna screena (Prikaz, Povijest, Unos, Dijagnoza) pa bi to izgledalo ovako:
 
-__Prikaz -1
+_Prikaz-1_
 Pogrešan naziv tipke. Dodati button "Unos" u LinearLayout ispod labele "Naslov"
 
-__Povijest-3
+_Povijest-3_
 Podaci nisu smješteni u ListFragment
 
-__Dijagnoza-69
+_Dijagnoza-69_
 Graf ide van granica screena. Dodati nazive varijabli u legendu.
